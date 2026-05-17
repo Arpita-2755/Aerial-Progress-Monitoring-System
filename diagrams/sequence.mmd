@@ -1,0 +1,14 @@
+sequenceDiagram
+    participant E as Engineer
+    participant UI as React UI
+    participant API as Flask API
+    participant CV as Vision Engine
+    participant DB as SQLite
+    E->>UI: Select project and two dates
+    UI->>API: POST /api/projects/{id}/compare
+    API->>DB: Load image records
+    API->>CV: Align and compare images
+    CV-->>API: SSIM, mask, boxes, completion delta
+    API->>DB: Store comparison result
+    API-->>UI: JSON with overlay URLs
+    UI-->>E: Side-by-side progress view

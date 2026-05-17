@@ -1,0 +1,5 @@
+source,target,ssim_score,changed_area_percent,completion_delta,boxes,highlight
+site_alpha_2026-01-05_stage_1.jpg,site_alpha_2026-01-26_stage_2.jpg,0.8937,22.66,0.0,24,change_highlight_3250a536e64a42.jpg
+site_alpha_2026-01-26_stage_2.jpg,site_alpha_2026-02-16_stage_3.jpg,0.8832,18.58,0.0,26,change_highlight_bf0f68a9479047.jpg
+site_alpha_2026-02-16_stage_3.jpg,site_alpha_2026-03-09_stage_4.jpg,0.8806,18.7,0.0,21,change_highlight_0427eee22dbb4b.jpg
+site_alpha_2026-03-09_stage_4.jpg,site_alpha_2026-03-30_stage_5.jpg,0.8845,21.33,0.0,22,change_highlight_2c223be023594c.jpg

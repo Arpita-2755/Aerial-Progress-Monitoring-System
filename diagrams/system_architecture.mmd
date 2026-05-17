@@ -1,0 +1,11 @@
+flowchart LR
+    U[Engineer / Admin] --> F[React + Tailwind Frontend]
+    F -->|REST + session cookie| B[Flask Backend API]
+    B --> A[Authentication + RBAC]
+    B --> P[Project and Upload Services]
+    P --> S[(SQLite Database)]
+    P --> FS[Image Storage]
+    B --> CV[OpenCV + SSIM Vision Engine]
+    CV --> PR[Processed Masks and Overlays]
+    B --> R[PDF Report Generator]
+    R --> RF[Reports Folder]

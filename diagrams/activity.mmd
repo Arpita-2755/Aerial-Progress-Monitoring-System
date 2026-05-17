@@ -1,0 +1,15 @@
+flowchart TD
+    Start([Start]) --> Login{Authenticated?}
+    Login -- No --> Auth[Login or Register]
+    Auth --> Project
+    Login -- Yes --> Project[Open Project]
+    Project --> Upload{New Survey?}
+    Upload -- Yes --> Analyze[Upload and Analyze Image]
+    Upload -- No --> Compare[Select Historical Dates]
+    Analyze --> Compare
+    Compare --> Detect[Detect Change Regions]
+    Detect --> Review[Review Completion and Boxes]
+    Review --> Report{Need Report?}
+    Report -- Yes --> PDF[Generate PDF]
+    Report -- No --> End([End])
+    PDF --> End

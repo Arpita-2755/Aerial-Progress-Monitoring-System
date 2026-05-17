@@ -1,0 +1,10 @@
+flowchart LR
+    User[User] --> Auth[1.0 Authentication]
+    User --> Project[2.0 Project Management]
+    Project --> DB[(D1 SQLite)]
+    Project --> Files[(D2 Upload Storage)]
+    Files --> Vision[3.0 CV Processing]
+    Vision --> Processed[(D3 Processed Outputs)]
+    Vision --> Analytics[4.0 Analytics]
+    Analytics --> Report[5.0 Report Generation]
+    Report --> User

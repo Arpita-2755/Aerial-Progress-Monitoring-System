@@ -1,0 +1,31 @@
+erDiagram
+    USER ||--o{ PROJECT : owns
+    PROJECT ||--o{ PROJECT_IMAGE : contains
+    PROJECT ||--o{ COMPARISON_RESULT : has
+    PROJECT_IMAGE ||--o{ COMPARISON_RESULT : source
+    PROJECT_IMAGE ||--o{ COMPARISON_RESULT : target
+    USER {
+      int id
+      string email
+      string password_hash
+      bool is_admin
+    }
+    PROJECT {
+      int id
+      int user_id
+      string name
+      string location
+      string status
+    }
+    PROJECT_IMAGE {
+      int id
+      int project_id
+      date capture_date
+      float completion_percent
+    }
+    COMPARISON_RESULT {
+      int id
+      int project_id
+      float ssim_score
+      float changed_area_percent
+    }
