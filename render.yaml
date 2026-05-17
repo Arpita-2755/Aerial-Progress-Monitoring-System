@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: aerial-progress-backend
+    env: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn run:app
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: FRONTEND_ORIGIN
+        value: https://your-frontend-domain.example
+      - key: ENABLE_YOLO
+        value: false
+  - type: web
+    name: aerial-progress-frontend
+    env: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://aerial-progress-backend.onrender.com
